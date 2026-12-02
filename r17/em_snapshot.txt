@@ -1,0 +1,4 @@
+东方财富数据中心快照（下载于 2026-12-02 UTC）：
+predict.jsonl.gz  文件 1 个  行数 179857  解压后内容 SHA-256 630774cd511b3e44095fdc961e1f2b580f0f6aa62b198f396315dbd9dbb3000d
+repo.jsonl.gz  文件 1 个  行数 5987  解压后内容 SHA-256 b2177f0da6078247c9c79fc8323510a3f64f4719f8976743d3b88966e8e623df
+holderchg.jsonl.gz  文件 1 个  行数 141518  解压后内容 SHA-256 dffaf4d57ee36320a49c62214a347df8629dd0cdfa78aa56492d0098b79f4b30
